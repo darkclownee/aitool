@@ -4,53 +4,55 @@ import { NavLink } from 'react-router-dom';
 const TopNavBar: React.FC = () => {
   return (
     <header className="bg-white dark:bg-slate-950 sticky top-0 z-50 w-full border-b border-slate-50 dark:border-slate-900">
-      <div className="flex justify-between items-center w-full px-8 h-16 max-w-screen-2xl mx-auto">
-        <div className="flex items-center gap-8">
+      <div className="flex justify-between items-center w-full px-8 h-16 max-w-screen-2xl mx-auto relative">
+        <div className="flex items-center">
           <NavLink to="/" className="text-xl font-bold text-[#00113a] dark:text-white tracking-tighter font-headline">Smart Legal AI</NavLink>
-          <nav className="hidden md:flex items-center space-x-6">
-            <NavLink
-              to="/"
-              className={({ isActive }) =>
-                isActive
-                  ? "text-[#002366] dark:text-blue-400 border-b-2 border-[#002366] pb-1 font-headline text-sm font-semibold tracking-tight"
-                  : "text-slate-500 dark:text-slate-400 hover:text-[#002366] font-headline text-sm font-semibold tracking-tight transition-colors"
-              }
-            >
-              Home
-            </NavLink>
-            <NavLink
-              to="/academy"
-              className={({ isActive }) =>
-                isActive
-                  ? "text-[#002366] dark:text-blue-400 border-b-2 border-[#002366] pb-1 font-headline text-sm font-semibold tracking-tight"
-                  : "text-slate-500 dark:text-slate-400 hover:text-[#002366] font-headline text-sm font-semibold tracking-tight transition-colors"
-              }
-            >
-              Academy
-            </NavLink>
-            <NavLink
-              to="/workspace"
-              className={({ isActive }) =>
-                isActive
-                  ? "text-[#002366] dark:text-blue-400 border-b-2 border-[#002366] pb-1 font-headline text-sm font-semibold tracking-tight"
-                  : "text-slate-500 dark:text-slate-400 hover:text-[#002366] font-headline text-sm font-semibold tracking-tight transition-colors"
-              }
-            >
-              Workspace
-            </NavLink>
-            <NavLink
-              to="/media"
-              className={({ isActive }) =>
-                isActive
-                  ? "text-[#002366] dark:text-blue-400 border-b-2 border-[#002366] pb-1 font-headline text-sm font-semibold tracking-tight"
-                  : "text-slate-500 dark:text-slate-400 hover:text-[#002366] font-headline text-sm font-semibold tracking-tight transition-colors"
-              }
-            >
-              Media
-            </NavLink>
-          </nav>
         </div>
-        <div className="flex items-center gap-4">
+
+        <nav className="hidden md:flex items-center space-x-6 absolute left-1/2 -translate-x-1/2">
+          <NavLink
+            to="/"
+            className={({ isActive }) =>
+              isActive
+                ? "text-[#002366] dark:text-blue-400 border-b-2 border-[#002366] pb-1 font-headline text-sm font-semibold tracking-tight"
+                : "text-slate-500 dark:text-slate-400 hover:text-[#002366] font-headline text-sm font-semibold tracking-tight transition-colors"
+            }
+          >
+            Home
+          </NavLink>
+          <NavLink
+            to="/academy"
+            className={({ isActive }) =>
+              isActive
+                ? "text-[#002366] dark:text-blue-400 border-b-2 border-[#002366] pb-1 font-headline text-sm font-semibold tracking-tight"
+                : "text-slate-500 dark:text-slate-400 hover:text-[#002366] font-headline text-sm font-semibold tracking-tight transition-colors"
+            }
+          >
+            Academy
+          </NavLink>
+          <NavLink
+            to="/workspace"
+            className={({ isActive }) =>
+              isActive
+                ? "text-[#002366] dark:text-blue-400 border-b-2 border-[#002366] pb-1 font-headline text-sm font-semibold tracking-tight"
+                : "text-slate-500 dark:text-slate-400 hover:text-[#002366] font-headline text-sm font-semibold tracking-tight transition-colors"
+            }
+          >
+            Workspace
+          </NavLink>
+          <NavLink
+            to="/media"
+            className={({ isActive }) =>
+              isActive
+                ? "text-[#002366] dark:text-blue-400 border-b-2 border-[#002366] pb-1 font-headline text-sm font-semibold tracking-tight"
+                : "text-slate-500 dark:text-slate-400 hover:text-[#002366] font-headline text-sm font-semibold tracking-tight transition-colors"
+            }
+          >
+            Media
+          </NavLink>
+        </nav>
+
+        <div className="flex items-center gap-4 ml-auto">
           <div className="relative hidden sm:block">
             <span className="absolute left-3 top-1/2 -translate-y-1/2 material-symbols-outlined text-outline">search</span>
             <input
